@@ -45,12 +45,12 @@ jobs:
       # On `workflow_run` the default checkout is the HEAD of the default branch,
       # not the released commit, so check out the commit the publish ran on.
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Node.js
-        uses: actions/setup-node@v6
+        uses: actions/setup-node@v7
         with:
           node-version: 26
 
@@ -61,7 +61,7 @@ jobs:
         run: npm run docs
 
       - name: Upload docs
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: docs/
 
