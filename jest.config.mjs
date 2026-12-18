@@ -2,7 +2,7 @@
 const config = {
 	verbose: true,
 	testEnvironment: 'node',
-	testRegex: 'src/test/.*.test.ts',
+	testRegex: 'src/test/.*\\.test\\.ts$',
 	extensionsToTreatAsEsm: ['.ts'],
 	moduleNameMapper: {
 		// NOTE: Imports in src/ end in .js (required by ESM), but Jest must find
