@@ -169,10 +169,10 @@ function buildTypescript({ force, args = '' }) {
 
 	deleteLib();
 
-	// Generate .js CommonJS code and .d.ts TypeScript declaration files in lib/.
 	// Type check everything, tests included, without generating anything.
 	executeCmd('tsc --noEmit');
 
+	// Generate .js ESM code and .d.ts TypeScript declaration files in lib/.
 	// NOTE: tsconfig.build.json excludes tests, so they don't end in lib/.
 	executeCmd(`tsc -p tsconfig.build.json ${args}`);
 }
