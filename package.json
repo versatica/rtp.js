@@ -5,11 +5,17 @@
 	"author": "Iñaki Baz Castillo <ibc@aliax.net> (https://inakibaz.me)",
 	"homepage": "https://github.com/versatica/rtp.js",
 	"license": "ISC",
-	"type": "module",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/versatica/rtp.js.git"
 	},
+	"keywords": [
+		"rtp",
+		"rtcp",
+		"webrtc",
+		"nodejs"
+	],
+	"type": "module",
 	"exports": {
 		"./package.json": "./package.json",
 		"./packets/RTP": {
@@ -38,12 +44,6 @@
 		"LICENSE",
 		"README.md",
 		"lib"
-	],
-	"keywords": [
-		"rtp",
-		"rtcp",
-		"webrtc",
-		"nodejs"
 	],
 	"engines": {
 		"node": ">=22.12"
