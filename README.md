@@ -5,7 +5,7 @@
 [![][github-actions-shield-rtp.js-npm-publish]][github-actions-rtp.js-npm-publish]
 [![][github-actions-shield-docs]][github-actions-docs]
 
-RTP stack for Node.js and browser written in TypeScript. **rtp.js** provides with an API to parse, generate and modify RTP and RTCP packets.
+RTP stack for Node.js and browser written in TypeScript. **rtp.js** provides an API to parse, generate and modify RTP and RTCP packets.
 
 ## Installation
 

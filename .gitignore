@@ -1,7 +1,9 @@
+## Node.
 /node_modules
 /lib
+
+## Others.
 /docs
 /coverage
 /.cache
 /.claude
-
